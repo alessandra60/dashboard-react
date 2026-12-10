@@ -1,6 +1,10 @@
 # Smart Field Monitoring Dashboard (React + TypeScript)
 
-A front-end study project that monitors simulated field devices on an interactive map.
+## What it does
+
+This dashboard monitors the location, battery level and temperature of devices, and warns you when there is a problem.
+
+All data is simulated: the app is a demonstration and is not connected to real devices.
 
 <img width="1892" height="1302" alt="image" src="https://github.com/user-attachments/assets/d030bb9e-aa18-48cc-adaa-2805fbd770fb" />
 
@@ -12,7 +16,12 @@ A front-end study project that monitors simulated field devices on an interactiv
 - Temperature chart in SVG
 - Pause button and filters
 -  Automated tests (Vitest and Testing Library) that run before each deployment
+-  <img width="1552" height="1166" alt="image" src="https://github.com/user-attachments/assets/4bcd339e-81d7-4825-8b3c-28d0e1b85a86" />
+
 -  Works offline with a service worker (map tiles require a connection)
+
+<img width="1601" height="1308" alt="image" src="https://github.com/user-attachments/assets/3cde90de-9a9c-4496-b7b2-38ee721c4b2c" />
+
 
 ## Built with
 React, TypeScript, Vite, Leaflet and GitHub Actions
