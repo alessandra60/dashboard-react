@@ -11,6 +11,7 @@ A front-end study project that monitors simulated field devices on an interactiv
 - Alerts that explain the reason
 - Temperature chart in SVG
 - Pause button and filters
+-  Automated tests (Vitest and Testing Library) that run before each deployment
 
 ## Built with
 React, TypeScript, Vite, Leaflet and GitHub Actions
