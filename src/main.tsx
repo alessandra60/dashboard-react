@@ -4,3 +4,12 @@ import './styles.css';
 import App from './App';
 
 createRoot(document.getElementById('root')!).render(<App />);
+
+// ativa o modo offline somente no site publicado
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch((error) => {
+      console.warn('Offline mode unavailable', error);
+    });
+  });
+}
