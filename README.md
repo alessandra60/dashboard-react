@@ -12,6 +12,7 @@ A front-end study project that monitors simulated field devices on an interactiv
 - Temperature chart in SVG
 - Pause button and filters
 -  Automated tests (Vitest and Testing Library) that run before each deployment
+-  Works offline with a service worker (map tiles require a connection)
 
 ## Built with
 React, TypeScript, Vite, Leaflet and GitHub Actions
@@ -57,4 +58,4 @@ This is a React rewrite of my [HTML, CSS and JavaScript version](https://github.
 - The temperature chart has a text description
 - Alert messages are announced when they change
 
-**Tip:** use "Pause updates" to stop the data from changing while you explore.
+
