@@ -1,0 +1,53 @@
+/* ===== 1. CORES (mude aqui para trocar o tema) ===== */
+:root {
+  --fundo: #0f172a;
+  --painel: #1e293b;
+  --texto: #f1f5f9;
+  --suave: #94a3b8;
+  --ok: #4ade80;
+  --alerta: #fca5a5;
+  --destaque: #38bdf8;
+}
+
+/* ===== 2. LAYOUT ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: var(--fundo); color: var(--texto); }
+.app { display: grid; grid-template-columns: 260px 1fr; min-height: 100vh; }
+aside { background: var(--painel); padding: 20px; }
+main { padding: 20px; display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+h1 { font-size: 1.2rem; margin-bottom: 4px; }
+h2 { font-size: .95rem; margin-bottom: 10px; }
+.suave { color: var(--suave); font-size: .85rem; }
+
+.cartoes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.cartao { background: var(--painel); border-radius: 12px; padding: 14px; }
+.cartao strong { display: block; font-size: 1.8rem; }
+
+#mapa { height: 420px; border-radius: 12px; background: var(--painel); }
+
+/* ===== 3. BOTÕES E LISTA ===== */
+.filtros { flex-wrap: wrap; display: flex; gap: 6px; margin: 16px 0 10px; }
+button { min-height: 44px; border: 0; border-radius: 8px; padding: 0 12px;
+         background: #334155; color: var(--texto); cursor: pointer; font: inherit; }
+button.ativo { background: var(--destaque); color: #000; }
+.dispositivo { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 8px; text-align: left; margin-bottom: 6px; }
+.dispositivo.selecionado { outline: 2px solid var(--destaque); }
+.dispositivo span:first-child { white-space: nowrap; }
+.dispositivo span:last-child { text-align: right; }
+.status-ok { color: var(--ok); }
+.status-alerta { color: var(--alerta); font-weight: bold; }
+
+#aviso-alerta, #aviso-offline { padding: 12px; border-radius: 8px; }
+#aviso-alerta { background: #7f1d1d; }
+#aviso-offline { background: #78350f; }
+[hidden] { display: none !important; }
+button:focus-visible { outline: 3px solid #facc15; outline-offset: 2px; }
+#pausar { margin-top: 12px; width: 100%; }
+
+canvas { width: 100%; height: 160px; }
+
+/* ===== 4. TABLETS E CELULARES ===== */
+@media (max-width: 900px) {
+  .app { grid-template-columns: 1fr; }
+  #mapa { height: 340px; }
+}
